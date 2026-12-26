@@ -70,7 +70,7 @@ histogram(~vary,data=df)
 
 
 ##* todo junto
-histbxp(df$vary,varlab = "Ingreso total ($/mes)")
+histbxp(df$vary,xlab = "Ingreso total ($/mes)")
 
 ##! Estadistica descriptiva
 descstat(data=df,y=c("vary"))

@@ -58,14 +58,14 @@ nrow(df)
 ##* usando la funcion assigncl() del paquete datana
 df<-assigncl(data=df,variable = "yaju")
 head(df)
-table(df$yaju.class)
+table(df$yaju.cl)
 
 ##-(ii) Aplicando el test estadistico de Levene
 library(car)
-leveneTest(df$res, df$yaju.class)
+leveneTest(df$res, df$yaju.cl)
 
 ##-(iii) Aplicando el test estadistico de Bartlett
-bartlett.test(df$res, df$yaju.class)
+bartlett.test(df$res, df$yaju.cl)
 
 #╔═════════════════╗
 #║ Fin del script! ║

@@ -112,7 +112,7 @@ hist(comunas.orde.porvotos, xlab = "Numero de votos sufragados (nivel comunal)")
 miles.votos<-comunas.orde.porvotos/1000
 hist(miles.votos, xlab = "Votos a nivel comunal (en miles de votos)")
 
-histbxp(y=miles.votos,varlab = "Votos a nivel comunal (en miles de votos)")
+histbxp(y=miles.votos,xlab = "Votos a nivel comunal (en miles de votos)")
 
 descstat(miles.votos,full = TRUE, eng = FALSE)
 ##+====================================================

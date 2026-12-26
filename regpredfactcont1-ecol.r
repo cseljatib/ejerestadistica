@@ -57,7 +57,7 @@ histogram(~vary,data=df)
 
 
 ##* todo junto
-histbxp(df$vary,varlab = "Peso (Kg)")
+histbxp(df$vary,xlab = "Peso (Kg)")
 
 ##* Estadistica descriptiva
 descstat(data=df,y=c("vary"))

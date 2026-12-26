@@ -7,9 +7,9 @@
 ##!║ Ejemplo: Datos de ingreso per capita por pais.                 ║
 ##-║-----------------------------------------------------------     ║
 ## ║                                                                ║
-##>║ Profesor: Christian Salas Eljatib                              ║
+##>║ Profesor: Christian Salas-Eljatib                              ║
 ##+║ E-mail: christian.salas AT uchile DOT cl                       ║
-##*║ Web: https://eljatib.com                                       ║
+##*║ Web: https://eljatib.org                                       ║
 ##!╚════════════════════════════════════════════════════════════════╝
 
 
